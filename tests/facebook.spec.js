@@ -18,7 +18,7 @@ test('Facebook login form should handle empty fields', async ({ page }) => {
 
     // Keep both fields empty
     await emailField.fill('');
-    await passwordField.fill('jhjhjkhjhjkhh');
+    await passwordField.fill('');
 
     // Verify both fields are empty
     await expect(emailField).toHaveValue('');
