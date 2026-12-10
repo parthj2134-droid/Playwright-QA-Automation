@@ -224,7 +224,7 @@ test('DemoQA Draggable - Cursor Top Test', async ({ page }) => {
         name: 'Cursor Style'
     }).click();
 
-    const draggable = page.locator('#cursorTop');
+    const draggable = page.locator('#cursorTopLeft');
 
     await expect(draggable).toBeVisible();
 
